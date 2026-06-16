@@ -102,7 +102,7 @@ export const selectHasWeatherData = createSelector(
     current !== null && hourly !== null && daily !== null,
 );
 
-// Slices today's hourly data — the API returns 48h, we display 24h
+// Slices today's hourly data - the API returns 48h, we display 24h
 export const selectTodayHourly = createSelector(
   selectHourlyForecast,
   (hourly) => {

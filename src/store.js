@@ -10,9 +10,9 @@ import {
   REGISTER,
 } from "redux-persist";
 import storage from "redux-persist/lib/storage";
-import authReducer from "./Authslice";
-import locationReducer from "./Locationslice";
-import weatherReducer from "./Weatherslice";
+import authReducer from "./store/Authslice";
+import locationReducer from "./store/Locationslice";
+import weatherReducer from "./store/Weatherslice";
 
 /*
   Selective persistence strategy:

@@ -1,10 +1,10 @@
-import axiosInstance from "./axiosInstance";
+import axiosInstance from "./axios";
 
 /*
   All functions append ai=false via the Axios instance default params.
   Callers only need to pass the domain-specific parameters.
 
-  IP-based lookup — no lat/lon required. The API auto-detects the
+  IP-based lookup - no lat/lon required. The API auto-detects the
   caller's IP and returns coordinates + location metadata in the
   response body.
 */
@@ -49,7 +49,7 @@ export async function fetchDaily({ lat, lon, days = 7, units = "metric" }) {
 }
 
 /*
-  Geo-IP weather — auto-detects location from IP.
+  Geo-IP weather - auto-detects location from IP.
   Returns weather data + geo metadata (city, region, country)
   in the response headers: x-city, x-region, x-country, x-lat, x-lon.
 */
